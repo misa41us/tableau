@@ -1,0 +1,856 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='netflix_top500_global_movies_2025_2026' inline='true' name='federated.15mjce90e4m6tw1dwshp8118q14e' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='netflix_top500_global_movies_2025_2026' name='textscan.14mysyl12a2b8112a14wl05oydgd'>
+            <connection class='textscan' directory='C:/Temp2/IT Exps Courses/Tableau/Week 2 - Data Collection Statisitics Tableau Chart Overview/Homework Group' filename='netflix_top500_global_movies_2025_2026.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.14mysyl12a2b8112a14wl05oydgd' name='netflix_top500_global_movies_2025_2026.csv' table='[netflix_top500_global_movies_2025_2026#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='overall_rank' ordinal='0' />
+            <column datatype='string' name='movie_title' ordinal='1' />
+            <column datatype='integer' name='total_hours_viewed' ordinal='2' />
+            <column datatype='integer' name='weeks_in_top10' ordinal='3' />
+            <column datatype='integer' name='best_rank' ordinal='4' />
+            <column datatype='date' name='first_appeared' ordinal='5' />
+            <column datatype='date' name='last_appeared' ordinal='6' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>overall_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[overall_rank]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>overall_rank</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>movie_title</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[movie_title]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>movie_title</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_hours_viewed</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_hours_viewed]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>total_hours_viewed</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>weeks_in_top10</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[weeks_in_top10]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>weeks_in_top10</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>best_rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[best_rank]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>best_rank</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>first_appeared</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[first_appeared]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>first_appeared</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>last_appeared</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[last_appeared]</local-name>
+            <parent-name>[netflix_top500_global_movies_2025_2026.csv]</parent-name>
+            <remote-alias>last_appeared</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='netflix_top500_global_movies_2025_2026.csv' datatype='table' name='[__tableau_internal_object_id__].[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]' role='measure' type='quantitative' />
+      <column caption='Best Rank' datatype='integer' name='[best_rank]' role='measure' type='quantitative' />
+      <column caption='First Appeared' datatype='date' name='[first_appeared]' role='dimension' type='ordinal' />
+      <column caption='Last Appeared' datatype='date' name='[last_appeared]' role='dimension' type='ordinal' />
+      <column caption='Movie Title' datatype='string' name='[movie_title]' role='dimension' type='nominal' />
+      <column caption='Overall Rank' datatype='integer' name='[overall_rank]' role='measure' type='quantitative' />
+      <column caption='Total Hours Viewed' datatype='integer' name='[total_hours_viewed]' role='measure' type='quantitative' />
+      <column caption='Weeks In Top10' datatype='integer' name='[weeks_in_top10]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/misa4/AppData/Local/Temp/TableauTemp/#TableauTemp_0t9cx9a1x22imn1bdq6ut1h93aec.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/14/2026 12:23:14 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>overall_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[overall_rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>overall_rank</remote-alias>
+              <ordinal>0</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>500</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>movie_title</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[movie_title]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>movie_title</remote-alias>
+              <ordinal>1</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>500</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_hours_viewed</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_hours_viewed]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_hours_viewed</remote-alias>
+              <ordinal>2</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>271</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>weeks_in_top10</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[weeks_in_top10]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>weeks_in_top10</remote-alias>
+              <ordinal>3</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>13</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>best_rank</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[best_rank]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>best_rank</remote-alias>
+              <ordinal>4</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>first_appeared</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[first_appeared]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>first_appeared</remote-alias>
+              <ordinal>5</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>65</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>last_appeared</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[last_appeared]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>last_appeared</remote-alias>
+              <ordinal>6</ordinal>
+              <family>netflix_top500_global_movies_2025_2026.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>65</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='netflix_top500_global_movies_2025_2026.csv' id='netflix_top500_global_movies_2025_2026.csv_2C51113C6F434A20A27E210A3BB41F1E'>
+            <properties context=''>
+              <relation connection='textscan.14mysyl12a2b8112a14wl05oydgd' name='netflix_top500_global_movies_2025_2026.csv' table='[netflix_top500_global_movies_2025_2026#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='overall_rank' ordinal='0' />
+                  <column datatype='string' name='movie_title' ordinal='1' />
+                  <column datatype='integer' name='total_hours_viewed' ordinal='2' />
+                  <column datatype='integer' name='weeks_in_top10' ordinal='3' />
+                  <column datatype='integer' name='best_rank' ordinal='4' />
+                  <column datatype='date' name='first_appeared' ordinal='5' />
+                  <column datatype='date' name='last_appeared' ordinal='6' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Total Hours Viewed by Movie'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='netflix_top500_global_movies_2025_2026' name='federated.15mjce90e4m6tw1dwshp8118q14e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15mjce90e4m6tw1dwshp8118q14e'>
+            <column caption='Movie Title' datatype='string' name='[movie_title]' role='dimension' type='nominal' />
+            <column-instance column='[movie_title]' derivation='None' name='[none:movie_title:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_hours_viewed]' derivation='Sum' name='[sum:total_hours_viewed:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Hours Viewed' datatype='integer' name='[total_hours_viewed]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:total_hours_viewed:qk]' palette='sunrise_sunset_diverging_10_0' type='interpolated' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='on' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <size column='[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:total_hours_viewed:qk]' />
+              <color column='[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:total_hours_viewed:qk]' />
+              <text column='[federated.15mjce90e4m6tw1dwshp8118q14e].[none:movie_title:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-line-first' value='true' />
+                <format attr='mark-labels-line-last' value='true' />
+                <format attr='mark-labels-range-min' value='true' />
+                <format attr='mark-labels-range-max' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-range-scope' value='pane' />
+                <format attr='mark-labels-range-field' value='' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{0C366F25-2CDE-4477-B332-E3021C174707}' />
+    </worksheet>
+    <worksheet name='Weeks in Top 10 by Movie'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='netflix_top500_global_movies_2025_2026' name='federated.15mjce90e4m6tw1dwshp8118q14e' />
+          </datasources>
+          <datasource-dependencies datasource='federated.15mjce90e4m6tw1dwshp8118q14e'>
+            <column caption='Movie Title' datatype='string' name='[movie_title]' role='dimension' type='nominal' />
+            <column-instance column='[movie_title]' derivation='None' name='[none:movie_title:nk]' pivot='key' type='nominal' />
+            <column-instance column='[weeks_in_top10]' derivation='Sum' name='[sum:weeks_in_top10:qk]' pivot='key' type='quantitative' />
+            <column caption='Weeks In Top10' datatype='integer' name='[weeks_in_top10]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.15mjce90e4m6tw1dwshp8118q14e].[none:movie_title:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:weeks_in_top10:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.15mjce90e4m6tw1dwshp8118q14e].[none:movie_title:nk]</rows>
+        <cols>[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:weeks_in_top10:qk]</cols>
+      </table>
+      <simple-id uuid='{1B84E9DF-1073-40AD-82C4-4125444748FE}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Total Hours Viewed by Movie'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.15mjce90e4m6tw1dwshp8118q14e].[sum:total_hours_viewed:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.15mjce90e4m6tw1dwshp8118q14e].[none:movie_title:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BDDCF501-7BEC-4DD0-890A-90C1FCDBDA08}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Weeks in Top 10 by Movie'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.15mjce90e4m6tw1dwshp8118q14e].[none:movie_title:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{60D06A01-6A06-41D9-B26F-4716C1B37BA7}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Total Hours Viewed by Movie' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Weeks in Top 10 by Movie' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
